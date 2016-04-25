@@ -1,5 +1,3 @@
-# Old (Closed) Issues
-
 ## X1 Team start times
 
 - Phone in time is calculated automatically given start time and section
