@@ -1,5 +1,3 @@
-# Current (Open) Issues
-
 ## X7 Clipper Pattern [feature]
 
 Not for initial release.
@@ -68,7 +66,7 @@ I'll see what I can do...
 This is quite important now that we're planning on adding new features.
 
 
-# 61 Deal with challenges from more than one year [bug]
+## X61 Deal with challenges from more than one year [bug]
 
 
 ## X87 Cannot score teams that visited no checkpoints e.g. due to dropping out [bug]
