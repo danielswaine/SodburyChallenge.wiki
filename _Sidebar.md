@@ -11,5 +11,4 @@
 * Reference
   - [[Database Tables]]
   - [[Old (Closed) Issues]]
-  - [[Current (Open) Issues]]
   - [[Old (Closed) Pull Requests]]
